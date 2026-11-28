@@ -11,7 +11,10 @@
   "coverage_complete": true,
   "unmeasured_commits": [],
   "required": true,
-  "status": "pending",
+  "status": "complete",
+  "diff_hash": "98e53b5366229c778c9d94811b5f4dc6339fcd0e44bbee15dbb3a1a4ff4d7855",
+  "answer_digest": "f0d15ad547eeed23da2c355d2dfbd763ac4ec17fa2c567acc955d65f5a3f7ab2",
+  "review_fingerprint": "da2447be07c9ac46828d518c5d5e19cc5704d096eb16de942acbcf018442f4c5",
   "schema_version": 1,
   "change_id": "Ief41e7e0803a5f92c7d0bd00ee572baacdec874c",
   "workbench_started": true
